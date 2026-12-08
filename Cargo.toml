@@ -1,0 +1,10 @@
+[package]
+name = "livecheck"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+license = "MIT"
+description = "Verify files against a snapshot list of sha256, size, mtime and path (Rust port of a small Bash tool)"
+
+[profile.dev]
+opt-level = 2
